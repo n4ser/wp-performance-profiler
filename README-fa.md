@@ -49,4 +49,4 @@ define('SAVEQUERIES', true);
 
 ## مجوز
 
-GPL نسخه 1 یا بالاتر
+GPL نسخه 2 یا بالاتر
